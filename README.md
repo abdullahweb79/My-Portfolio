@@ -1,70 +1,85 @@
 # Muhammad Abdullah — Developer Portfolio
 
-A responsive, single-page portfolio website presenting my background, technical skills, experience, and selected web-development projects.
+A responsive, single-page personal portfolio website presenting Muhammad Abdullah's background, technical skills, experience, selected projects, and contact information.
 
-## Live preview
+## Overview
 
-A live deployment URL is not currently documented in this repository. Open `index.html` locally to preview the site.
+The portfolio is implemented as a static front end using HTML, CSS, and vanilla JavaScript. Its visual design uses a clean, modern layout with typography, responsive sections, project highlights, and interactive details.
 
 ## Highlights
 
-- Responsive single-page layout with desktop and mobile navigation
-- Sections for profile, skills, projects, experience, achievements, and contact
-- Project screenshots stored in the `images/` directory
-- Downloadable résumé PDF
-- Motion and interaction designed with reduced-motion preferences in mind
+- Responsive single-page portfolio.
+- Sections for introduction, profile, skills, projects, experience, and contact.
+- Project showcase and supporting visual assets.
+- Downloadable résumé PDF.
+- Custom typography using Google Fonts.
+- Browser-side interaction and motion effects.
 
-## Built with
+## Technology
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
 - Google Fonts
 
-The portfolio is implemented as a static front end; it does not require a Node.js build process.
+No framework, package manager, backend, or database is required by the current static implementation.
+
+## Project structure
+
+```text
+My-Portfolio/
+├── images/                        # Project screenshots and visual assets
+├── Abdullah_FullStack_Dev_Res.pdf # Downloadable résumé
+└── index.html                     # Portfolio markup, styles, and interactions
+```
 
 ## Run locally
 
 1. Clone the repository:
-
    ```bash
    git clone https://github.com/abdullahweb79/My-Portfolio.git
+   cd My-Portfolio
    ```
-
-2. Open the project folder.
-3. Open `index.html` in a modern browser, or serve the folder with a local static HTTP server.
-
-## Repository structure
-
-```text
-My-Portfolio/
-├── images/                       # Project screenshots and visual assets
-├── Abdullah_FullStack_Dev_Res.pdf # Résumé PDF
-└── index.html                    # Portfolio page, styles, and interactions
-```
-
-## Featured work shown in the portfolio
-
-- **Speak Easy** — bilingual speech-therapy platform (repository access is private).
-- **DuffleCraftCo** — business website for leather goods.
-- **E-commerce** — full-stack commerce project.
-- **Inventory** — inventory-management application.
-
-See the individual repositories for implementation details. Features and technologies listed on the portfolio should be kept aligned with the current code in those projects.
-
-## Maintenance checklist
-
-- Keep project descriptions and screenshots current.
-- Verify external links and contact methods before publishing.
-- Do not commit API keys, passwords, session secrets, or private customer data.
-- Keep résumé information consistent with the latest version.
-
----
-
-Maintained by [Muhammad Abdullah](https://github.com/abdullahweb79).
-
+2. Open `index.html` in a modern browser, or serve the folder with a local static HTTP server.
+3. Keep the `images/` directory in its original relative location so image references continue to work.
 
 ## Live demo
 
-> **Live demo:** https://abdullahweb79.github.io/My-Portfolio/
-This placeholder is intentional. Do not publish an unverified URL. For server-backed applications, deploy the backend and database before adding a public demo link.
+[Open My Portfolio on GitHub Pages](https://abdullahweb79.github.io/My-Portfolio/)
+
+The URL is present in the repository's previous README. Confirm the page is currently available and that its assets and navigation work before treating the deployment as verified.
+
+## Featured work
+
+The portfolio links to selected projects, including full-stack web applications, an inventory application, a business website, and front-end practice projects. Visit each project's repository for its current implementation and technical documentation.
+
+## Architecture
+
+The website is a static client-side application. Page markup, styling, and interaction logic are contained in the HTML entry file, with image and résumé assets stored separately.
+
+## Maintenance
+
+- Keep résumé information and project descriptions current.
+- Verify external links and contact methods before publishing.
+- Keep screenshots aligned with the current versions of projects.
+- Do not include API keys, passwords, session secrets, or confidential client information.
+- Ensure all résumé details are accurate and suitable for public viewing.
+
+## Testing checklist
+
+- Check navigation and section links.
+- Verify images and résumé download.
+- Test the layout on mobile, tablet, and desktop.
+- Check browser console for errors.
+- Verify the published URL after any deployment changes.
+
+No automated test suite is currently documented.
+
+## Author
+
+**Muhammad Abdullah**  
+GitHub: [@abdullahweb79](https://github.com/abdullahweb79)
+
+## Repository
+
+[View My-Portfolio on GitHub](https://github.com/abdullahweb79/My-Portfolio)
